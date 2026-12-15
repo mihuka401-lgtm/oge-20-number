@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ОГЭ Системы</string>
+    <string name="nav_solver">Решатель</string>
+    <string name="nav_bank">Задания №20</string>
+    <string name="nav_guide">Памятка</string>
+    <string name="solve_button">Расписать решение</string>
+    <string name="copy_solution">Скопировать решение</string>
+    <string name="copied_snackbar">Решение скопировано в буфер обмена</string>
+    <string name="history_title">История решений</string>
+    <string name="clear_all">Очистить</string>
+    <string name="mode_exam">Для бланка ОГЭ</string>
+    <string name="mode_detailed">Подробно</string>
+    <string name="check_title">Проверка корней</string>
+    <string name="answer_label">Ответ</string>
+</resources>

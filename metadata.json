@@ -1,0 +1,6 @@
+{
+  "name": "ОГЭ Системы",
+  "description": "Удобный пошаговый решатель систем уравнений для 20 задания ОГЭ по математике с подробной росписью, проверкой ОДЗ и банком примеров.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
